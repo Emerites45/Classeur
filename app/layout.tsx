@@ -5,6 +5,7 @@ import "./globals.css";
 import { TopAppBar } from "@/layout/TopAppBar";
 import { ThemeProvider } from "next-themes";
 import { Sidebar } from "@/layout/Sidebar";
+import { Toaster } from "sonner";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -35,6 +36,7 @@ export default function RootLayout({
               <main className="pt-24 pl-64 min-h-screen">
                 <div className="px-8 pb-12">
                   {children}
+                  <Toaster position="top-right" expand={false} richColors theme="dark" />
                 </div>
               </main>
             </div>
